@@ -13,12 +13,12 @@ A route is consist of three main components. ex: `controller-name/methode-name/p
  03. Parameters - For now we can pass a value to the method as the last components of the route.
  ex: `blog-holder/list-blog-post/year-2015`
 
-### Controllers
+#### Controllers
 Controller class name should be written in camel-case, first letter with Capital. The string `Controller` should be attached at the end of class name. The file name also has the same convention to save. 
  
   ex: The controller is `UserController` and the file name is `UserController.php`  
 
-### Models 
+#### Models 
 Model class name should be written in camel-case, first letter with Capital. The string `Model` should be attached at the end of class name. The file name also has the same convention to save.
  
   ex: The controller is `UserModel` and the file name is `UserModel.php`   
